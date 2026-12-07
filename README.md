@@ -7,7 +7,7 @@
 | | ФИО | GitHub | Figma (имя в профиле) |
 |---|---|---|---|
 | Номер команды |2 | | |
-| Студент 1 Муталип Азамат |azamatmutalip-create |Муталип Азамат |
+| Студент 1 |Муталип Азамат |azamatmutalip-create |Муталип Азамат |
 | Студент 2 |Кусаинов Рахат |kusainivroha2009-coder |Kusainov Rahat |
 
 ## Файл Figma команды
