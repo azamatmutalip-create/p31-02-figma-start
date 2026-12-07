@@ -6,16 +6,16 @@
 
 | | ФИО | GitHub | Figma (имя в профиле) |
 |---|---|---|---|
-| Номер команды | | | |
-| Студент 1 | | | |
-| Студент 2 | | | |
+| Номер команды |2 | | |
+| Студент 1 Муталип Азамат |azamatmutalip-create |Муталип Азамат |
+| Студент 2 |Кусаинов Рахат |kusainivroha2009-coder |Kusainov Rahat |
 
 ## Файл Figma команды
 
 Ссылка на файл (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=0-1&t=Um4E1xEgfEdRyvnx-1
 ```
 
 ## Условие
