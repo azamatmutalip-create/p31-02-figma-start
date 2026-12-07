@@ -15,7 +15,7 @@
 Ссылка на файл (доступ «Anyone with the link → can view»):
 
 ```
-https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=0-1&t=Um4E1xEgfEdRyvnx-1
+https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=0-1&t=mk7V0UWV4fXpuYUH-1
 ```
 
 ## Условие
@@ -58,4 +58,4 @@ https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%
 1. ссылку на форк `https://github.com/<ник>/p31-02-figma-start`;
 2. ссылку на файл Figma команды;
 3. скриншот окна **Share** этого файла, где видны оба участника (у напарника роль **can edit**);
-4. нажать «Сдать».
+4. нажать «Сдать»..
